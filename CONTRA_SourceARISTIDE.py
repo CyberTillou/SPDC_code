@@ -69,3 +69,4 @@ if __name__ == "__main__":
     print("Layer thicknesses (um) =", h)
     print("Aluminum fractions =", xAlu)
     print("Total thickness (um) =", htot)
+    print('hello world')
